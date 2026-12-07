@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.0-preview.12
+
+- Applied the user-approved plain-background fallback to Advanced Status: replaced the entire colored footer region and expand/collapse surfaces with the window's cream RGB(251,248,234).
+- Removed the red/pink top lip, rainbow band and control outline. Preserved stat fields, labels, control positions, and original image dimensions.
+- Kept the clean chevrons, with slightly darker arrows for pressed feedback; no border or background tint is added on press.
+- Updated six assets and the privacy-safe preview. File checks passed; final in-game result awaits reload.
+
 ## v0.1.0-preview.11
 
 - Removed the Advanced Status strip's inner outline, which appeared recessed against its surrounding rainbow backdrop.
