@@ -1,0 +1,13 @@
+_backup*/
+**/_backup*/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+.env
+.env.*
+savedata/
+*.grf
+*.gpf
+*.exe
+*.zip
