@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.0-preview.9
+
+- Removed borrowed white flower/snowflake/dot ornaments from the Advanced Status expand/collapse strips.
+- Kept a clean Rainbow gradient, left-hand chevrons, borders, and normal/pressed states; only four existing strip textures changed.
+- Refreshed the privacy-safe Status preview and release package. File validation passed; final in-game appearance awaits reload confirmation.
+
 ## v0.1.0-preview.8
 
 - Added dedicated Status/Advanced Status textures based on the reference panel geometry, recolored to Rainbowtastic's cream and six pastel colors.
