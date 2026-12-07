@@ -663,18 +663,18 @@
     },
     {
       "path": "btn_back.bmp",
-      "bytes": 2616,
-      "sha256": "8605ceb02cc531760025f5181cacc0e48e0e00bc517a76d83c0a1958384e5b4a"
+      "bytes": 2614,
+      "sha256": "7ee74ca3b4694f06c6794e4220daca45931406963c1467beec5934f9193fe613"
     },
     {
       "path": "btn_back_a.bmp",
-      "bytes": 2616,
-      "sha256": "8a56344497467fea481c2484f3e8a5b920455131f8f9e147744bbb5733560c2c"
+      "bytes": 2614,
+      "sha256": "4d995d2857291960423cb3b15248aa48da4acd8db9e2523592515899ee641e00"
     },
     {
       "path": "btn_back_b.bmp",
-      "bytes": 2616,
-      "sha256": "8a56344497467fea481c2484f3e8a5b920455131f8f9e147744bbb5733560c2c"
+      "bytes": 2614,
+      "sha256": "79a8a00361c1de39742562fb8f75ca47bbccf8bbc5e396f70f791a61c89b8a9d"
     },
     {
       "path": "btn_buy.bmp",
@@ -708,18 +708,18 @@
     },
     {
       "path": "btn_close.bmp",
-      "bytes": 2616,
-      "sha256": "d130536ab5bad21af9f87ab255ee2d45b99043c1de6bc8f90aabdf1b668b8e18"
+      "bytes": 2614,
+      "sha256": "ddb9b289972456b4bf883f07ba8a555179cad1f5e3e6fc5396b52efc4a49059e"
     },
     {
       "path": "btn_close_a.bmp",
-      "bytes": 2616,
-      "sha256": "d4da920c8c849eb57b229e729e9d785ea9e77e2582f72a1cb6c6554f4794b88e"
+      "bytes": 2614,
+      "sha256": "181ef427cd21085835cb6a196b50e7e33c0db42acbf9dc841dc3b8eeba43e35d"
     },
     {
       "path": "btn_close_b.bmp",
-      "bytes": 2616,
-      "sha256": "d4da920c8c849eb57b229e729e9d785ea9e77e2582f72a1cb6c6554f4794b88e"
+      "bytes": 2614,
+      "sha256": "2cda2a72e239c741fd605a66db0719c5ef3262a67a8c499de73ac4e5b875fa4b"
     },
     {
       "path": "btn_del.bmp",
@@ -788,18 +788,18 @@
     },
     {
       "path": "btn_next.bmp",
-      "bytes": 2616,
-      "sha256": "82e288f8675634996de8c1472fd87b34c7bd40593d698aed4568de95a56b561f"
+      "bytes": 2614,
+      "sha256": "cee77b5b76340aa228984d7559fbf2ea80aae4305bf981493633531b7781e3e8"
     },
     {
       "path": "btn_next_a.bmp",
-      "bytes": 2616,
-      "sha256": "1558a95f11f374bd6bfacdbf31b555a09e8f4a459b20ce35d39e35df2d08d29c"
+      "bytes": 2614,
+      "sha256": "62e0a0437f125f715c450d67f16500211a520389e78917e35c438c511dbc0730"
     },
     {
       "path": "btn_next_b.bmp",
-      "bytes": 2616,
-      "sha256": "1558a95f11f374bd6bfacdbf31b555a09e8f4a459b20ce35d39e35df2d08d29c"
+      "bytes": 2614,
+      "sha256": "96aa22bee7e7b771f988812029c3c009df23f242230f6cce6876dbd1b7ca114d"
     },
     {
       "path": "btn_ok.bmp",

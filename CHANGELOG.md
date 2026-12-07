@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.0-preview.4
+
+- Framed NEXT, BACK, and CLOSE dialogue buttons with the same rounded cream-peach design and orange-yellow hover as the action buttons.
+- Added Thai labels ถัดไป / กลับ / ปิด; preserved all nine original 42×20 normal/hover/pressed textures and client click areas.
+- Added a dialogue-button asset-only preview with no personal information or game dialogue. Updated manifest and release ZIP.
+- Local file and preview checks passed; in-game rendering awaits confirmation.
+
 ## v0.1.0-preview.3
 
 - Rounded action buttons further and added soft cream-to-peach fills, subtle highlights/shadows, and warm brown Thai labels.
