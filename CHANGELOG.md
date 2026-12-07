@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.0-preview.6
+
+- Aligned Thai button labels to one shared font origin/baseline instead of centering each word by its individual visible glyph bounds.
+- Moved OK and Sell labels down 2 pixels (seven normal/hover/pressed/disabled textures). Cancel and all button surfaces, dimensions, colors, and click areas remain unchanged.
+- Updated the action-button asset-only preview, manifest, and release ZIP. Native-size image checks passed; in-game alignment awaits confirmation.
+
 ## v0.1.0-preview.5
 
 - Smoothed all 26 action/dialogue button variants with 8× supersampled rounded surfaces, thinner blended outlines, and softer shadows.
