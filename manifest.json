@@ -679,32 +679,32 @@
     {
       "path": "btn_buy.bmp",
       "bytes": 2614,
-      "sha256": "ec4e3d69516def27191f7a242a318c343338ba9587c21f9a2610c15d3f4e5810"
+      "sha256": "9d6dbfc461d25948025f80cb7482f2e9ff20715ac21a05b842ae6d477b2b3678"
     },
     {
       "path": "btn_buy_a.bmp",
       "bytes": 2614,
-      "sha256": "4ac7e8fba466bb5d6289c93ff332042dcfd054a695b3fa13a82447dbc1dfca89"
+      "sha256": "265c9b86bb9633135673a7a6afc2c6034b142c4717a0021a24916ac95416ecb0"
     },
     {
       "path": "btn_buy_b.bmp",
       "bytes": 2614,
-      "sha256": "207a57cd53cd06146f3d4a2e900d3a26e2659681ec25a5e3d886344d17ec4996"
+      "sha256": "345bedba4b9c31f55f01ea4dc3111788606f630861458d92b402fc1d59ecc9c0"
     },
     {
       "path": "btn_cancel.bmp",
       "bytes": 2614,
-      "sha256": "194ee25610c9620bea26403aa40dc952070986b1a81a64617723778bf7527e54"
+      "sha256": "9ba3fbe571f3100d995b1eaa9a387e1594952fa7d70c7d62ad48453d39b9fb51"
     },
     {
       "path": "btn_cancel_a.bmp",
       "bytes": 2614,
-      "sha256": "1b126036134be4d0d23dc10a504647fb6fa3653a2f876ce843bbe0f2455ac0de"
+      "sha256": "a2616dd4cf6858eecc2276ece8061bf36ee4e7cae492f66ebe450911ca0d37cf"
     },
     {
       "path": "btn_cancel_b.bmp",
       "bytes": 2614,
-      "sha256": "811196078b574a4708d049fe4acb9b6d70dacea85def9efa7b53fb543777ea45"
+      "sha256": "ee149c5bb35c91faf54de934d2bcf53d0e204c3148ae0e147635a31baff38875"
     },
     {
       "path": "btn_close.bmp",
@@ -754,22 +754,22 @@
     {
       "path": "btn_exchange.bmp",
       "bytes": 2614,
-      "sha256": "5f3c1c018d96e0436ee49bac5a4ed6ccdeb3e9465399cf02a01ce0e7e46fdb98"
+      "sha256": "8813ed30218bc4d8b4e502d431a2059bd989dc4a754b3d236fdac5e2f869b63e"
     },
     {
       "path": "btn_exchange_a.bmp",
       "bytes": 2614,
-      "sha256": "9f5c6e938359832cfd96f3b6e886f938ce8608518ae75f02e0f0b1a20caa09a8"
+      "sha256": "30af13d9d6c97d38be84f22528105ffd19678017c222d4b2cdf9a079f0f3a891"
     },
     {
       "path": "btn_exchange_b.bmp",
       "bytes": 2614,
-      "sha256": "1f60c9c6f9f1d31bf31fbd0e42c37333bde0a7de5cea0ad95140da871e971203"
+      "sha256": "1531eb83bac6c6fd29b24e9168a23bff45ef0c304c676be3f232273428c5c4f9"
     },
     {
       "path": "btn_exchange_dis.bmp",
       "bytes": 2614,
-      "sha256": "c7165f1000b6cf9df6d092f8edc4b046d3a61b07e650353622632844a4575162"
+      "sha256": "f57250ccaaf45079112f47ce96c69ced840f97d78e76507a01847f358f490e5b"
     },
     {
       "path": "btn_feed.bmp",
@@ -804,22 +804,22 @@
     {
       "path": "btn_ok.bmp",
       "bytes": 2614,
-      "sha256": "a22a6803c6bd8fea2b81f994913300bf930eba4235dbf92adca6a67d128171df"
+      "sha256": "aa7c2fc5fc96e8abcf3998d0fce3e8a8265fca129e9c70d04d2ef5de01c089e1"
     },
     {
       "path": "btn_ok_a.bmp",
       "bytes": 2614,
-      "sha256": "68ef4f3c472122efcaab8f80718fc2a017786738ce930828c8a87140cf5d67ee"
+      "sha256": "9ab26bfad5bca5101c5361b6ccc4d4279821fa372d5c41bfee67c3beb2bb5e77"
     },
     {
       "path": "btn_ok_b.bmp",
       "bytes": 2614,
-      "sha256": "6a26c28c2f2d12a4a8bcbf52c1024cef0a05c23686e335ed4b81b3351395df46"
+      "sha256": "062f715f0fec6ce095bb15634e071b53e108d090fcd534baa17458eef3fb0419"
     },
     {
       "path": "btn_ok_dis.bmp",
       "bytes": 2614,
-      "sha256": "abe6785185cebc59f8ef0a55535797bae5afa78a6abdd6c6b7598bcb4cd72234"
+      "sha256": "c573d22936b21c28a0eb33f173767600b4c03a59706151da0426260059556436"
     },
     {
       "path": "btn_resize.bmp",
@@ -844,17 +844,17 @@
     {
       "path": "btn_sell.bmp",
       "bytes": 2614,
-      "sha256": "0c4cd3fce9a015388e132318fa912327792549651abb00ccae403a3d5d39ceff"
+      "sha256": "9793b50de2e05d9558b58000e5c8afd763d49224c362c501bb3bd5aead3ec5b7"
     },
     {
       "path": "btn_sell_a.bmp",
       "bytes": 2614,
-      "sha256": "bcf512992e322148c5a682fd4fb32637501003f56fee76a748397ae5efd1f45a"
+      "sha256": "786752c17bb861891432a3b4a175a00277f4e8b3c0f4b29fb202f151809180fe"
     },
     {
       "path": "btn_sell_b.bmp",
       "bytes": 2614,
-      "sha256": "eb3d326aba6cec880d0d4db8125319da05cf17195324923673cccaa4aee88a9e"
+      "sha256": "7d5352bccb471600c19d1a5dcecff90927dd918eedebde207839bc71dfef80cb"
     },
     {
       "path": "btn_send.bmp",

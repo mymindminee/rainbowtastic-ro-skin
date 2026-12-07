@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.0-preview.3
+
+- Rounded action buttons further and added soft cream-to-peach fills, subtle highlights/shadows, and warm brown Thai labels.
+- Replaced blue hover with a theme-matched orange-yellow gradient; pressed buttons remain distinctly deeper peach.
+- Preserved all 17 existing 42×20 button variants, including subdued disabled states. No interaction or trade logic changed.
+- Updated the character-free asset preview, manifest, and release package. File validation passed; in-game rendering still needs confirmation.
+
 ## v0.1.0-preview.2
 
 - Added matching cream/peach framed buttons for OK, Buy, Sell, Cancel, and Trade (17 texture variants).
