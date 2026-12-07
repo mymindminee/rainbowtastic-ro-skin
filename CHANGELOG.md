@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.0-preview.8
+
+- Added dedicated Status/Advanced Status textures based on the reference panel geometry, recolored to Rainbowtastic's cream and six pastel colors.
+- Kept baked labels and field geometry; replaced reference character illustrations with original faint pastel ribbons.
+- Added rainbow expand/collapse strips for normal and pressed states, retaining original 276×18 dimensions and transparency.
+- Added a character-free panel preview; no live names, stats, guild, or equipment information is published.
+- Six new assets validated locally. Modern status texture loading still awaits in-game confirmation.
+
 ## v0.1.0-preview.7
 
 - Replaced hard rainbow bands in six bottom status-bar pieces with continuous top-to-bottom pastel interpolation: pink, peach, amber, yellow, sage, blue.

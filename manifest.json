@@ -2,6 +2,16 @@
   "skin": "Rainbowtastic",
   "files": [
     {
+      "path": "basic_interface/LV_UP_OFF.bmp",
+      "bytes": 5732,
+      "sha256": "4566e60d99b14298290b817c00caff0ef017c1389599bebc49f544bf0dce5880"
+    },
+    {
+      "path": "basic_interface/LV_UP_ON.bmp",
+      "bytes": 5732,
+      "sha256": "66db0e4234dafc9c43f90db0094f77c23f74b12d8ca10f8db40eb62a3bf2cf8f"
+    },
+    {
       "path": "basic_interface/arw_down.bmp",
       "bytes": 452,
       "sha256": "14fcd3916ba46ea7b3a986b909561c51b3fe05f7c4b67a22d48d8d2df064b1b0"
@@ -400,16 +410,6 @@
       "path": "basic_interface/itemwin_right.bmp",
       "bytes": 534,
       "sha256": "d248e60c5f3f63cc14cb73b64b2b591d46d3ef6ea18c737019f1b3994e332c8a"
-    },
-    {
-      "path": "basic_interface/LV_UP_OFF.bmp",
-      "bytes": 5732,
-      "sha256": "4566e60d99b14298290b817c00caff0ef017c1389599bebc49f544bf0dce5880"
-    },
-    {
-      "path": "basic_interface/LV_UP_ON.bmp",
-      "bytes": 5732,
-      "sha256": "66db0e4234dafc9c43f90db0094f77c23f74b12d8ca10f8db40eb62a3bf2cf8f"
     },
     {
       "path": "basic_interface/mesbtn_01.bmp",
@@ -1105,6 +1105,36 @@
       "path": "shortcut/shortcut_frame.bmp",
       "bytes": 29702,
       "sha256": "d60716e36827889c544f505102dddbe1286dfcb55f9520006f7382b56f724d3f"
+    },
+    {
+      "path": "statuswnd/expand_off_normal.bmp",
+      "bytes": 14958,
+      "sha256": "d74f3f31a6f0d9eeed18e6533376a4d72fdda517c548c34a0ddbda0c75e37ac4"
+    },
+    {
+      "path": "statuswnd/expand_off_press.bmp",
+      "bytes": 14958,
+      "sha256": "1b87604286e81e6d439647790faf4111c66f30d4d95f273a3a91a3cc544f6e3a"
+    },
+    {
+      "path": "statuswnd/expand_on_normal.bmp",
+      "bytes": 14958,
+      "sha256": "753599294a3ee2f86e424d5e9577a010670f6e11da182af9d7cb4eb0c7a98775"
+    },
+    {
+      "path": "statuswnd/expand_on_press.bmp",
+      "bytes": 14958,
+      "sha256": "1b87604286e81e6d439647790faf4111c66f30d4d95f273a3a91a3cc544f6e3a"
+    },
+    {
+      "path": "statuswnd/w_ex_statwin_bg.bmp",
+      "bytes": 188214,
+      "sha256": "10fb0d242f50752fb61ff4179cef6ef7df1ba67a38a04471f18bbcfbb227ed5c"
+    },
+    {
+      "path": "statuswnd/w_statwin_bg.bmp",
+      "bytes": 104214,
+      "sha256": "9f0e62e002122fa989c6eb62b147d64ff3cba9b66f88ceeae152543f3045a002"
     },
     {
       "path": "sysbox_arr_l.bmp",
