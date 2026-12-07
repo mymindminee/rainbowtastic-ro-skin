@@ -34,6 +34,10 @@
 
 ![NPC dialogue buttons — asset-only preview](previews/dialogue-buttons.png)
 
+แถบสถานะด้านล่างใช้สายรุ้งพาสเทลไล่สีต่อเนื่อง **จากบนลงล่าง** โดยคงขอบและขนาดเดิม ทั้งรุ่นสูง 21px และ 29px
+
+![Smooth vertical pastel status bars — asset-only preview](previews/status-bars.png)
+
 ## ข้อจำกัดและสิ่งที่ยังต้องทดสอบ
 
 - การมีไฟล์ BMP และตรวจสีผ่าน **ไม่ได้ยืนยันว่าไคลเอนต์เรียกใช้ไฟล์นั้น** โดยเฉพาะ Basic Info รุ่นใหม่และภาพแท็บกระเป๋าบางรุ่น

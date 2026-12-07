@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.0-preview.7
+
+- Replaced hard rainbow bands in six bottom status-bar pieces with continuous top-to-bottom pastel interpolation: pink, peach, amber, yellow, sage, blue.
+- Updated both 21px and 29px bar variants; preserved dimensions, non-gradient pixels, borders and transparency masks.
+- Verified every body scanline has a distinct interpolated color and left/middle/right joins match exactly.
+- Added a character-free status-bar preview and refreshed the manifest/release ZIP. In-game appearance remains pending confirmation.
+
 ## v0.1.0-preview.6
 
 - Aligned Thai button labels to one shared font origin/baseline instead of centering each word by its individual visible glyph bounds.

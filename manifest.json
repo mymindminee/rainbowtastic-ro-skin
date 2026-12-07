@@ -158,33 +158,33 @@
     },
     {
       "path": "basic_interface/btnbar_left.bmp",
-      "bytes": 1400,
-      "sha256": "ed176629d5114f4af7c8dc2acce739a22537e7c4e4df990d3f4b2ed54987fce4"
+      "bytes": 1398,
+      "sha256": "b807117b9e3404fd6cf2e43513b6d0aeed56592ef7f207b625245ba6c5e37d92"
     },
     {
       "path": "basic_interface/btnbar_left2.bmp",
-      "bytes": 1912,
-      "sha256": "5a00cdc14597160775fa3b21724c7a7d4fc88a4b691d62edf77fdd58a434c7de"
+      "bytes": 1910,
+      "sha256": "75dc24b50f1fed9adb5a448bb31d413e232d89c62e95670e80f329e31704eadd"
     },
     {
       "path": "basic_interface/btnbar_mid.bmp",
-      "bytes": 1400,
-      "sha256": "70e483fe87ca8791c3ae06788231922d196ee6f4b54ff505a06c85623cbe12bd"
+      "bytes": 1398,
+      "sha256": "3f2c15e1160bd3b365bf7e6b6dcdd6b7d64da969bf1fb46e8d22fb7b7777248f"
     },
     {
       "path": "basic_interface/btnbar_mid2.bmp",
-      "bytes": 1912,
-      "sha256": "25f11951e4292904323f676cbfa7c823f0d8ca14eb27fc636478581c4ee50a45"
+      "bytes": 1910,
+      "sha256": "adb41589fd36d75a5e2d856a28d93bd7a8104e3fbe89aeace9992097b01378e0"
     },
     {
       "path": "basic_interface/btnbar_right.bmp",
-      "bytes": 1400,
-      "sha256": "73dd9dfb32b854cf0302f133c8d5b179a3b07b4a4cce1af84c4ebb149008643e"
+      "bytes": 1398,
+      "sha256": "6cb45178e018236b9f7dcf26860b71a7e091265ae36d01a71d1f95f1bec4f051"
     },
     {
       "path": "basic_interface/btnbar_right2.bmp",
-      "bytes": 1912,
-      "sha256": "92b9a7473466f1f3f2909c8839f1ab096ae3c2ab256b1b0f1df3f2033736d308"
+      "bytes": 1910,
+      "sha256": "6469acbdf35c64fec438924dabcab755f2d781040bc848a1fa750194ecaeec08"
     },
     {
       "path": "basic_interface/chatwin0_bg.bmp",
