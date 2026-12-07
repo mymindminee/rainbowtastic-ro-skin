@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.0-preview.10
+
+- Rebuilt the four Advanced Status expand/collapse strips with a straight, symmetric 1px themed border and a full interior Rainbow gradient.
+- Removed white highlight edges, corner holes and the mismatched arrow-area backdrop.
+- Reused the normal state's clean chevron mask for both normal/pressed states, fixing the pressed state's oversized dark patch.
+- Kept 276×18 dimensions and control positions. Pixel assertions confirm identical edge thickness, 38 arrow pixels and zero white/magenta pixels in every strip.
+- Refreshed the character-free preview and release ZIP; final in-game rendering awaits reload confirmation.
+
 ## v0.1.0-preview.9
 
 - Removed borrowed white flower/snowflake/dot ornaments from the Advanced Status expand/collapse strips.
