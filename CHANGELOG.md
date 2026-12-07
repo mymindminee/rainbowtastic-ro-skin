@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.0-preview.13
+
+- Repaired the broken separator above Advanced Status in both collapsed/expanded backgrounds.
+- Screenshot pixels matched the source defect at y102: missing pixels at x172 and x174–194. Filled only those 22 pixels per texture (44 pixels total).
+- Verified a continuous 280px line and unchanged pixels everywhere else, including plain cream header and pastel stat fields.
+- Refreshed the privacy-safe preview and release package; final in-game appearance awaits reload.
+
 ## v0.1.0-preview.12
 
 - Applied the user-approved plain-background fallback to Advanced Status: replaced the entire colored footer region and expand/collapse surfaces with the window's cream RGB(251,248,234).

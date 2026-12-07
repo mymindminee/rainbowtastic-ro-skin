@@ -1129,12 +1129,12 @@
     {
       "path": "statuswnd/w_ex_statwin_bg.bmp",
       "bytes": 188214,
-      "sha256": "8761ceaff5b5faedce74c887271e9b009f911d156dda240aecc3084b553d0e67"
+      "sha256": "3a0bd6a9b81ddabadb340864ec958c54f45b278eba4c724ae6254c471f656ae0"
     },
     {
       "path": "statuswnd/w_statwin_bg.bmp",
       "bytes": 104214,
-      "sha256": "08902f1241490d516f415d4e298a2821a6b34c1b01927aee4002fd30a7b67ee4"
+      "sha256": "c33f03f2b46547a260f6e6a26d222fb13bc6c0eaa7b4c51723ddc152fbbf81d9"
     },
     {
       "path": "sysbox_arr_l.bmp",
