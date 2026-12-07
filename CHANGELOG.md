@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.0-preview.2
+
+- Added matching cream/peach framed buttons for OK, Buy, Sell, Cancel, and Trade (17 texture variants).
+- Added clear Thai labels and distinct light-blue hover, peach pressed, and subdued existing disabled states.
+- Kept all original 42×20 dimensions; no click areas, trade conditions, or client logic changed.
+- Added a character-free button-state preview and regenerated the asset manifest and release ZIP.
+- File validation and preview inspection passed; in-game rendering still needs user confirmation.
+
 ## v0.1.0-preview.1
 
 First public snapshot of the modified Rainbowtastic skin.
