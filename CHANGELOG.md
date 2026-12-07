@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.0-preview.14
+
+- Restored a smooth left-to-right rainbow Advanced Status header matching the user's Basic Info reference, sampling the actual Basic Info header palette.
+- Aligned the 276px control to the same 280px background gradient at x2; no independent gradient, inner frame, white edge, or borrowed motifs.
+- Preserved the user-confirmed repaired separator at y102 and all stat fields and labels.
+- Verified seam-free normal-state composites, original dimensions, and clean chevrons across six textures. Updated the privacy-safe preview and release package; final game appearance awaits reload.
+
 ## v0.1.0-preview.13
 
 - Repaired the broken separator above Advanced Status in both collapsed/expanded backgrounds.
