@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.0-preview.5
+
+- Smoothed all 26 action/dialogue button variants with 8× supersampled rounded surfaces, thinner blended outlines, and softer shadows.
+- Kept Thai labels at native resolution for readability, original 42×20 dimensions, and the cream-peach/orange-yellow state palette.
+- Preserved opaque cream backing to avoid new transparency holes; refreshed both character-free button previews.
+- Local image validation passed; client-side appearance still awaits confirmation.
+
 ## v0.1.0-preview.4
 
 - Framed NEXT, BACK, and CLOSE dialogue buttons with the same rounded cream-peach design and orange-yellow hover as the action buttons.
