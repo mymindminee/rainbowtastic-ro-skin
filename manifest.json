@@ -1109,22 +1109,22 @@
     {
       "path": "statuswnd/expand_off_normal.bmp",
       "bytes": 14958,
-      "sha256": "5ec3b384a1e19cf64ff0c330da1aa82d566c9aaf1f4bd369c710b3a2c2b682b4"
+      "sha256": "6534c22786197261358b4fa23619a691a912fa813ea037b7c5023a3ab94bf113"
     },
     {
       "path": "statuswnd/expand_off_press.bmp",
       "bytes": 14958,
-      "sha256": "d4540324a8103617b4d4f37b129e33ec09e944eca414610c241063c6f3aefe47"
+      "sha256": "ff28a90ff13fefb90ad64d6097d2be777b6e89b01d71b4bd2f02e72ae696c168"
     },
     {
       "path": "statuswnd/expand_on_normal.bmp",
       "bytes": 14958,
-      "sha256": "7231e99ee362a22d141dccec4f7ca7e16f9b54890d9f4870a383c200187f2c5d"
+      "sha256": "27e77da9a01f475fe2ff73c771e5ddda10b954f7c0a7fb37fd1a1c583f3f2235"
     },
     {
       "path": "statuswnd/expand_on_press.bmp",
       "bytes": 14958,
-      "sha256": "8e5404bba1903a74e7d081b94dd4c127bf7e4e42f838820c8c9a363c98dc2037"
+      "sha256": "6c0e3ef0b55fe236867ee0f8e1be76d34528e7ae79f59737e999eb4572530c4c"
     },
     {
       "path": "statuswnd/w_ex_statwin_bg.bmp",

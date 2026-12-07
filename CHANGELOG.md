@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.0-preview.11
+
+- Removed the Advanced Status strip's inner outline, which appeared recessed against its surrounding rainbow backdrop.
+- Matched normal-state control scanlines to the underlying panel footer at its observed y104 placement instead of fitting a separate gradient into the control.
+- Verified the combined y103–123 gradient remains pixel-identical at the seam; kept chevrons, dimensions and darker pressed feedback.
+- Updated four strip assets and the character-free preview. Local checks passed; final in-game appearance awaits reload.
+
 ## v0.1.0-preview.10
 
 - Rebuilt the four Advanced Status expand/collapse strips with a straight, symmetric 1px themed border and a full interior Rainbow gradient.
